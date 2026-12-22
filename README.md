@@ -1,5 +1,6 @@
 # VeloxPlayer
 
+[![CI](https://github.com/abhijithprathap01-afk/velox-player/actions/workflows/ci.yml/badge.svg)](https://github.com/abhijithprathap01-afk/velox-player/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/downloads/)
 [![GUI: PySide6](https://img.shields.io/badge/UI-PySide6-41cd52.svg)](https://doc.qt.io/qtforpython-6/)
@@ -70,7 +71,7 @@ velox-player/
 ### 1. Clone and install dependencies
 
 ```powershell
-git clone https://github.com/<your-username>/velox-player.git
+git clone https://github.com/abhijithprathap01-afk/velox-player.git
 cd velox-player
 python -m venv .venv
 .\.venv\Scripts\activate

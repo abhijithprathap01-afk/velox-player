@@ -6,7 +6,7 @@ Thank you for your interest in contributing to **VeloxPlayer**! Contributions, b
 
 1. Clone or download the repository:
    ```bash
-   git clone https://github.com/<your-username>/velox-player.git
+   git clone https://github.com/abhijithprathap01-afk/velox-player.git
    cd velox-player
    ```
 2. Create a Python 3.10+ virtual environment and install dependencies:

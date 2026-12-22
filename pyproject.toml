@@ -48,6 +48,12 @@ dependencies = [
 dev = ["pytest>=8.0.0"]
 ytdlp = ["yt-dlp>=2024.1.0"]
 
+[project.urls]
+Homepage = "https://github.com/abhijithprathap01-afk/velox-player"
+Repository = "https://github.com/abhijithprathap01-afk/velox-player"
+Issues = "https://github.com/abhijithprathap01-afk/velox-player/issues"
+Changelog = "https://github.com/abhijithprathap01-afk/velox-player/blob/main/CHANGELOG.md"
+
 [project.scripts]
 velox-player = "velox_player.app:main"
 

@@ -13,3 +13,5 @@ All notable changes to **VeloxPlayer** will be documented in this file.
 - **Multi-Server Ping Scanner**:
   - Concurrent TCP handshake + ICMP latency, jitter, and packet-loss probing across VPN nodes, proxies, and stream targets.
   - **Fastest & Connect** automatic route selection and live active stream host ping telemetry.
+
+[0.1.0]: https://github.com/abhijithprathap01-afk/velox-player/releases/tag/v0.1.0
