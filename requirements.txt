@@ -1,0 +1,4 @@
+PySide6-Essentials>=6.6.0
+PySide6-Addons>=6.6.0
+python-vlc>=3.0.20123
+pytest>=8.0.0
